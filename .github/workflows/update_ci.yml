@@ -82,7 +82,7 @@ jobs:
         git commit -m "Update `date +%Y/%m/%d\ %H:%M:%S\ %Z`" -a || true
         
     - name: Push changes
-      uses: ad-m/github-push-action@master
+      uses: zyrouge/github-push-action@v1.0.12
       with:
         github_token: ${{secrets.REPO_TOKEN}}
         
