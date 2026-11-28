@@ -383,6 +383,7 @@
 ||ad-delivery.net^
 ||ad-ettoday.cdn.hinet.net^
 ||ad-locus.com^
+||ad-maven.com^
 ||ad-pay.de^
 ||ad-rotator.com^
 ||ad-score.com^
@@ -1976,7 +1977,6 @@
 ||audienceinsights.com^
 ||audio.ad^
 ||audit.aaa.mgtv.com^
-||audit.median.hu^
 ||audit.webinform.hu^
 ||augur.io^
 ||ausoafab.net^
@@ -1998,6 +1998,7 @@
 ||awzbijw.com^
 ||ax.120ask.com^
 ||ax.ifeng.com^
+||axcii.com^
 ||axonix.com^
 ||ay.delivery^
 ||ayads.co^
@@ -2083,6 +2084,7 @@
 ||banners.adultfriendfinder.com^
 ||banners.amigos.com^
 ||banners.asiafriendfinder.com^
+||banners.babylon-x.com^
 ||banners.bol.com.br^
 ||banners.cams.com^
 ||banners.czi.cz^
@@ -2203,6 +2205,7 @@
 ||benfly.net^
 ||berlipurplin.com^
 ||berp.com^
+||berrytots.com^
 ||bespoke.iln8.net^
 ||bestboundary.com^
 ||bestbuy.7tiv.net^
@@ -2279,7 +2282,6 @@
 ||blueconic.net^
 ||bluekai.com^
 ||bluelithium.com^
-||bluenest.net^
 ||bluewhaleweb.com^
 ||blushingbeast.com^
 ||blushingbread.com^
@@ -2483,6 +2485,7 @@
 ||canvas.gdt.qq.com^
 ||cap.cyberlink.com^
 ||cap.touclick.com^
+||capablepotato.com^
 ||capitalopera.com^
 ||capriciouscorn.com^
 ||captainbicycle.com^
@@ -2764,7 +2767,6 @@
 ||click2forhz.adsmogo.com^
 ||click2freemoney.com^
 ||click3forhz.adsmogo.com^
-||click4.pro^
 ||clickadddilla.com^
 ||clickadu.com^
 ||clickadu.io^
@@ -3481,7 +3483,6 @@
 ||dq.baomihua.com^
 ||dq95d35.com^
 ||dqapp.cdn.bcebos.com^
-||dragonbats.com^
 ||drd.hauchi.com.tw^
 ||dreport.meituan.net^
 ||dressimage.img-cn-beijing.aliyuncs.com^
@@ -3723,7 +3724,6 @@
 ||engagebdr.com^
 ||engageya.com^
 ||engine.adzerk.net^
-||engine.espace.netavenir.com^
 ||engine.lvehaisen.com^
 ||engine.tuia.cn^
 ||engine.tuicoco.com^
@@ -3894,6 +3894,7 @@
 ||fflsn.com^
 ||ffre.ffrepair.com^
 ||fghmc.ga25.com^
+||fhvfd.com^
 ||figsprotein.com^
 ||figurehunter.net^
 ||file.apicvn.com^
@@ -3974,10 +3975,10 @@
 ||freepay.com^
 ||freestats.com^
 ||freestats.tv^
+||freewebcounter.com^
 ||freewheel.com^
 ||freewheel.tv^
 ||freezingbuilding.com^
-||frequentflesh.com^
 ||freshrelevance.com^
 ||frontstat.agrantsem.com^
 ||fronttoad.com^
@@ -4267,7 +4268,6 @@
 ||hamsterspot.com^
 ||handsomehose.com^
 ||handyfireman.com^
-||handyincrease.com^
 ||hanmiyong.com^
 ||hao.7654.com^
 ||hao.qquu8.com^
@@ -5161,6 +5161,7 @@
 ||links-ranking.de^
 ||links.email.crunchbase.com^
 ||links.housekeep.com^
+||links.prosservice.fr^
 ||links.zoopla.co.uk^
 ||linksoutside.com^
 ||linkstable.com^
@@ -5974,6 +5975,7 @@
 ||nappyneck.com^
 ||nastydollars.com^
 ||native.propellerads.com^
+||native123.com^
 ||nativeads.cacafly.com^
 ||nativeroll.tv^
 ||navegg.com^
@@ -7588,7 +7590,6 @@
 ||show.ssports.com^
 ||show.suning.beer^
 ||showads.pubmatic.com^
-||shredform.com^
 ||shrek.6.cn^
 ||shrillspoon.com^
 ||shtt.shuqw.com^
@@ -8143,7 +8144,6 @@
 ||t.marketing.goindigo.in^
 ||t.mmtrkr.com^
 ||t.nc0.co^
-||t.news.browns-restaurants.co.uk^
 ||t.notif-colissimo-laposte.info^
 ||t.pie.org^
 ||t.podcast.co^
@@ -8280,7 +8280,6 @@
 ||testad.hot-mob.com^
 ||text-link-ads.com^
 ||textad.sexsearch.com^
-||textads.biz^
 ||textlink.simba.taobao.com^
 ||textlinks.com^
 ||tf.360.cn^
@@ -8323,6 +8322,7 @@
 ||tics.techdirt.com^
 ||tidaltv.com^
 ||tidysprite.com^
+||timeprince.com^
 ||tinybar.com^
 ||tinybluewhale.com^
 ||tinytendency.com^
@@ -9132,7 +9132,6 @@
 ||widnd.dajiadou6.com^
 ||wifishow.ggsafe.com^
 ||wikia-ads.wikia.com^
-||wikiquotations.com^
 ||win.gdt.qq.com^
 ||win.iqm.com^
 ||winads.cn^
@@ -9642,6 +9641,7 @@
 ||wxwm1.ikuailian.com^
 ||wxwm2.ikuailian.com^
 ||wz.37wan.com^
+||x-traceur.com^
 ||x.120ask.com^
 ||x.892155.com^
 ||x.adpro.cn^
